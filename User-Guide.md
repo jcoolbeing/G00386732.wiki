@@ -17,3 +17,7 @@ You also have 2 button below the ticker and price which allow you to purchase an
 It contains a JSON file in assets folder called stocks.JSON which I attempted to use to read 
 pre created prices for the ticker symbols but due to the app not working I had to take it off
 and count my loses.
+
+Cordova Plugin - Battery-status
+I added a battery check to the app so that the high frequency trader may be aware of how much time he or she
+has left until the device being used needs to charge.
